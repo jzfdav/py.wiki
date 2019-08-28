@@ -1,0 +1,5 @@
+Python functions
+print
+input
+int
+type
